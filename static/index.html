@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>📚 Book Recommendation System</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<link rel="stylesheet" href="static/style.css" />
+</head>
+<body>
+<div class="app-container">
+    <header>
+    <h1>📚 Book Recommendation System</h1>
+    <p>Find books similar to your favourites + explore new ones via Google Books.</p>
+    </header>
+
+    <main>
+    <!-- Collaborative Filtering Section -->
+    <section class="card">
+        <h2>Similar Books (ML-based)</h2>
+        <label for="book-select">Select a book from dataset:</label>
+        <select id="book-select">
+        <option value="" disabled selected>Loading books...</option>
+        </select>
+        <button id="recommend-btn">Recommend Similar Books</button>
+        <p id="ml-status" class="status"></p>
+        <ul id="recommendations-list"></ul>
+    </section>
+
+    <!-- Google Books Search Section -->
+    <section class="card">
+        <h2>Book Recommender with Cover Images</h2>
+        <div class="search-row">
+        <input
+            type="text"
+            id="search-input"
+            placeholder="Enter a topic, genre, or author (e.g., machine learning)"
+        />
+        <button id="search-btn">🔍 Recommend</button>
+        </div>
+        <p id="search-status" class="status"></p>
+        <div id="books-grid" class="grid"></div>
+    </section>
+    </main>
+
+    <footer>
+    <p>Made with ❤️ using Python, ML, and vanilla JS</p>
+    </footer>
+</div>
+
+<script src="static/script.js" defer></script>
+</body>
+</html>
